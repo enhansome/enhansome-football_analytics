@@ -19,7 +19,7 @@
             "open_issues": 41,
             "owner": "probberechts",
             "repo": "soccerdata",
-            "stars": 2148,
+            "stars": 2149,
             "topics": [
               "elo-rating",
               "espn",
@@ -53,7 +53,7 @@
             "open_issues": 40,
             "owner": "ML-KULeuven",
             "repo": "socceraction",
-            "stars": 831,
+            "stars": 832,
             "topics": [
               "soccer",
               "soccer-analytics",
@@ -97,7 +97,7 @@
             "language": "Python",
             "license": "BSD-3-Clause",
             "last_commit": "2026-11-06T20:56:03Z",
-            "open_issues": 101,
+            "open_issues": 102,
             "owner": "PySport",
             "repo": "kloppy",
             "stars": 574,
@@ -118,7 +118,7 @@
             "language": "Python",
             "license": "MIT",
             "last_commit": "2026-10-27T06:07:00Z",
-            "open_issues": 21,
+            "open_issues": 22,
             "owner": "andrewRowlinson",
             "repo": "mplsoccer",
             "stars": 556,
@@ -142,7 +142,7 @@
             "open_issues": 11,
             "owner": "oseymour",
             "repo": "ScraperFC",
-            "stars": 425,
+            "stars": 424,
             "topics": []
           },
           "first_seen": "2026-08-28T11:29:26.378Z"
@@ -163,7 +163,7 @@
             "open_issues": 3,
             "owner": "ML-KULeuven",
             "repo": "soccer_xg",
-            "stars": 260,
+            "stars": 261,
             "topics": [
               "soccer-analytics"
             ]
@@ -278,7 +278,7 @@
             "open_issues": 1,
             "owner": "JaseZiv",
             "repo": "worldfootballR",
-            "stars": 597,
+            "stars": 596,
             "topics": [
               "cran",
               "fbref",
@@ -678,7 +678,7 @@
             "open_issues": 65,
             "owner": "hudl",
             "repo": "open-data",
-            "stars": 3856,
+            "stars": 3859,
             "topics": [
               "football",
               "football-data",
@@ -706,7 +706,7 @@
             "open_issues": 41,
             "owner": "probberechts",
             "repo": "soccerdata",
-            "stars": 2148,
+            "stars": 2149,
             "topics": [
               "elo-rating",
               "espn",
@@ -740,7 +740,7 @@
             "open_issues": 11,
             "owner": "oseymour",
             "repo": "ScraperFC",
-            "stars": 425,
+            "stars": 424,
             "topics": []
           },
           "first_seen": "2026-08-28T11:29:26.378Z"
@@ -870,7 +870,7 @@
             "open_issues": 11,
             "owner": "oseymour",
             "repo": "ScraperFC",
-            "stars": 425,
+            "stars": 424,
             "topics": []
           },
           "first_seen": "2026-08-28T11:29:26.378Z"
@@ -891,7 +891,7 @@
             "open_issues": 41,
             "owner": "probberechts",
             "repo": "soccerdata",
-            "stars": 2148,
+            "stars": 2149,
             "topics": [
               "elo-rating",
               "espn",
@@ -997,7 +997,7 @@
             "open_issues": 1,
             "owner": "JaseZiv",
             "repo": "worldfootballR",
-            "stars": 597,
+            "stars": 596,
             "topics": [
               "cran",
               "fbref",
@@ -1208,7 +1208,7 @@
             "open_issues": 65,
             "owner": "hudl",
             "repo": "open-data",
-            "stars": 3856,
+            "stars": 3859,
             "topics": [
               "football",
               "football-data",
@@ -1516,7 +1516,7 @@
             "open_issues": 41,
             "owner": "probberechts",
             "repo": "soccerdata",
-            "stars": 2148,
+            "stars": 2149,
             "topics": [
               "elo-rating",
               "espn",
@@ -1550,7 +1550,7 @@
             "open_issues": 40,
             "owner": "ML-KULeuven",
             "repo": "socceraction",
-            "stars": 831,
+            "stars": 832,
             "topics": [
               "soccer",
               "soccer-analytics",
@@ -1594,7 +1594,7 @@
             "language": "Python",
             "license": "BSD-3-Clause",
             "last_commit": "2026-11-06T20:56:03Z",
-            "open_issues": 101,
+            "open_issues": 102,
             "owner": "PySport",
             "repo": "kloppy",
             "stars": 574,
@@ -1615,7 +1615,7 @@
             "language": "Python",
             "license": "MIT",
             "last_commit": "2026-10-27T06:07:00Z",
-            "open_issues": 21,
+            "open_issues": 22,
             "owner": "andrewRowlinson",
             "repo": "mplsoccer",
             "stars": 556,
@@ -1639,7 +1639,7 @@
             "open_issues": 11,
             "owner": "oseymour",
             "repo": "ScraperFC",
-            "stars": 425,
+            "stars": 424,
             "topics": []
           },
           "first_seen": "2026-08-28T11:29:26.378Z"
@@ -1660,7 +1660,7 @@
             "open_issues": 3,
             "owner": "ML-KULeuven",
             "repo": "soccer_xg",
-            "stars": 260,
+            "stars": 261,
             "topics": [
               "soccer-analytics"
             ]
@@ -2022,7 +2022,7 @@
             "open_issues": 1,
             "owner": "JaseZiv",
             "repo": "worldfootballR",
-            "stars": 597,
+            "stars": 596,
             "topics": [
               "cran",
               "fbref",
@@ -2255,7 +2255,7 @@
             "open_issues": 38,
             "owner": "vaastav",
             "repo": "Fantasy-Premier-League",
-            "stars": 1828,
+            "stars": 1829,
             "topics": [
               "fantasy-premier-league",
               "fpl",
@@ -2353,7 +2353,7 @@
             "open_issues": 40,
             "owner": "ML-KULeuven",
             "repo": "socceraction",
-            "stars": 831,
+            "stars": 832,
             "topics": [
               "soccer",
               "soccer-analytics",
@@ -2586,7 +2586,7 @@
             "id": 142275122,
             "language": "Jupyter Notebook",
             "license": "MIT",
-            "last_commit": "2026-11-27T09:15:42Z",
+            "last_commit": "2026-11-28T09:14:41Z",
             "open_issues": 83,
             "owner": "alan-turing-institute",
             "repo": "AIrsenal",
@@ -2701,7 +2701,7 @@
             "open_issues": 2,
             "owner": "mhaythornthwaite",
             "repo": "Football_Prediction_Project",
-            "stars": 321,
+            "stars": 320,
             "topics": [
               "data-science",
               "data-visualization",
@@ -2771,7 +2771,7 @@
             "id": 374589145,
             "language": "Python",
             "license": "MIT",
-            "last_commit": "2026-11-24T18:13:37Z",
+            "last_commit": "2026-11-28T12:27:31Z",
             "open_issues": 1,
             "owner": "martineastwood",
             "repo": "penaltyblog",
@@ -2813,7 +2813,7 @@
             "id": 374589145,
             "language": "Python",
             "license": "MIT",
-            "last_commit": "2026-11-24T18:13:37Z",
+            "last_commit": "2026-11-28T12:27:31Z",
             "open_issues": 1,
             "owner": "martineastwood",
             "repo": "penaltyblog",
@@ -3288,7 +3288,7 @@
             "id": 416449053,
             "language": "Python",
             "license": "MIT",
-            "last_commit": "2026-11-27T16:35:29Z",
+            "last_commit": "2026-11-28T15:27:21Z",
             "open_issues": 13,
             "owner": "sportsdataverse",
             "repo": "sportsdataverse-py",
@@ -4155,8 +4155,8 @@
             "id": 419544316,
             "language": "Python",
             "license": "GPL-3.0",
-            "last_commit": "2026-11-27T16:43:19Z",
-            "open_issues": 4,
+            "last_commit": "2026-11-29T07:08:13Z",
+            "open_issues": 2,
             "owner": "sportsdataverse",
             "repo": "sportypy",
             "stars": 52,
@@ -5816,8 +5816,8 @@
             "id": 350140643,
             "language": "R",
             "license": "GPL-3.0",
-            "last_commit": "2026-11-27T16:41:49Z",
-            "open_issues": 6,
+            "last_commit": "2026-11-29T07:36:24Z",
+            "open_issues": 8,
             "owner": "sportsdataverse",
             "repo": "sportyR",
             "stars": 120,
@@ -7742,7 +7742,7 @@
             "language": "Python",
             "license": "MIT",
             "last_commit": "2026-10-27T06:07:00Z",
-            "open_issues": 21,
+            "open_issues": 22,
             "owner": "andrewRowlinson",
             "repo": "mplsoccer",
             "stars": 556,
@@ -8958,7 +8958,7 @@
             "open_issues": 1,
             "owner": "JaseZiv",
             "repo": "worldfootballR",
-            "stars": 597,
+            "stars": 596,
             "topics": [
               "cran",
               "fbref",
@@ -8991,7 +8991,7 @@
             "open_issues": 11,
             "owner": "oseymour",
             "repo": "ScraperFC",
-            "stars": 425,
+            "stars": 424,
             "topics": []
           },
           "first_seen": "2026-08-28T11:29:26.378Z"
@@ -9341,7 +9341,7 @@
             "open_issues": 40,
             "owner": "ML-KULeuven",
             "repo": "socceraction",
-            "stars": 831,
+            "stars": 832,
             "topics": [
               "soccer",
               "soccer-analytics",
@@ -9512,7 +9512,7 @@
                     "open_issues": 1,
                     "owner": "JaseZiv",
                     "repo": "worldfootballR",
-                    "stars": 597,
+                    "stars": 596,
                     "topics": [
                       "cran",
                       "fbref",
@@ -9596,7 +9596,7 @@
             "open_issues": 1,
             "owner": "JaseZiv",
             "repo": "worldfootballR",
-            "stars": 597,
+            "stars": 596,
             "topics": [
               "cran",
               "fbref",
@@ -9786,7 +9786,7 @@
             "open_issues": 1,
             "owner": "matiassingers",
             "repo": "awesome-readme",
-            "stars": 21780,
+            "stars": 21783,
             "topics": [
               "awesome",
               "awesome-list",
@@ -9878,7 +9878,7 @@
     }
   ],
   "metadata": {
-    "last_updated": "2026-11-28T07:57:25.009Z",
+    "last_updated": "2026-11-29T07:37:38.688Z",
     "original_repository_info": {
       "archived": false,
       "description": "📊⚽  A collection of football analytics projects, data, and analysis by Edd Webster (@eddwebster), including a curated list of publicly available resources published by the football analytics community.",
@@ -9890,7 +9890,7 @@
       "open_issues": 5,
       "owner": "eddwebster",
       "repo": "football_analytics",
-      "stars": 2872,
+      "stars": 2873,
       "topics": [
         "analytics",
         "awesome",
