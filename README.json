@@ -19,7 +19,7 @@
             "open_issues": 41,
             "owner": "probberechts",
             "repo": "soccerdata",
-            "stars": 2150,
+            "stars": 2151,
             "topics": [
               "elo-rating",
               "espn",
@@ -53,7 +53,7 @@
             "open_issues": 40,
             "owner": "ML-KULeuven",
             "repo": "socceraction",
-            "stars": 832,
+            "stars": 833,
             "topics": [
               "soccer",
               "soccer-analytics",
@@ -207,7 +207,7 @@
             "open_issues": 12,
             "owner": "floodlight-sports",
             "repo": "floodlight",
-            "stars": 135,
+            "stars": 134,
             "topics": [
               "python",
               "sports-analytics",
@@ -415,7 +415,7 @@
             "open_issues": 1,
             "owner": "devinpleuler",
             "repo": "analytics-handbook",
-            "stars": 1721,
+            "stars": 1722,
             "topics": []
           },
           "first_seen": "2026-08-28T11:29:26.378Z"
@@ -460,8 +460,8 @@
             "id": 34543233,
             "language": null,
             "license": null,
-            "last_commit": "2026-09-30T10:56:35Z",
-            "open_issues": 121,
+            "last_commit": "2026-12-01T13:35:03Z",
+            "open_issues": 119,
             "owner": "openfootball",
             "repo": "awesome-football",
             "stars": 256,
@@ -569,7 +569,7 @@
                 "open_issues": 1,
                 "owner": "devinpleuler",
                 "repo": "analytics-handbook",
-                "stars": 1721,
+                "stars": 1722,
                 "topics": []
               },
               "first_seen": "2026-08-28T11:29:26.378Z"
@@ -678,7 +678,7 @@
             "open_issues": 65,
             "owner": "hudl",
             "repo": "open-data",
-            "stars": 3860,
+            "stars": 3861,
             "topics": [
               "football",
               "football-data",
@@ -706,7 +706,7 @@
             "open_issues": 41,
             "owner": "probberechts",
             "repo": "soccerdata",
-            "stars": 2150,
+            "stars": 2151,
             "topics": [
               "elo-rating",
               "espn",
@@ -845,7 +845,7 @@
             "open_issues": 2,
             "owner": "SkillCorner",
             "repo": "opendata",
-            "stars": 476,
+            "stars": 477,
             "topics": [
               "datascience",
               "soccer",
@@ -891,7 +891,7 @@
             "open_issues": 41,
             "owner": "probberechts",
             "repo": "soccerdata",
-            "stars": 2150,
+            "stars": 2151,
             "topics": [
               "elo-rating",
               "espn",
@@ -1094,8 +1094,8 @@
             "id": 34543233,
             "language": null,
             "license": null,
-            "last_commit": "2026-09-30T10:56:35Z",
-            "open_issues": 121,
+            "last_commit": "2026-12-01T13:35:03Z",
+            "open_issues": 119,
             "owner": "openfootball",
             "repo": "awesome-football",
             "stars": 256,
@@ -1115,8 +1115,8 @@
             "id": 34543233,
             "language": null,
             "license": null,
-            "last_commit": "2026-09-30T10:56:35Z",
-            "open_issues": 121,
+            "last_commit": "2026-12-01T13:35:03Z",
+            "open_issues": 119,
             "owner": "openfootball",
             "repo": "awesome-football",
             "stars": 256,
@@ -1208,7 +1208,7 @@
             "open_issues": 65,
             "owner": "hudl",
             "repo": "open-data",
-            "stars": 3860,
+            "stars": 3861,
             "topics": [
               "football",
               "football-data",
@@ -1257,7 +1257,7 @@
             "open_issues": 2,
             "owner": "SkillCorner",
             "repo": "opendata",
-            "stars": 476,
+            "stars": 477,
             "topics": [
               "datascience",
               "soccer",
@@ -1282,7 +1282,7 @@
             "open_issues": 1,
             "owner": "devinpleuler",
             "repo": "analytics-handbook",
-            "stars": 1721,
+            "stars": 1722,
             "topics": []
           },
           "first_seen": "2026-08-28T11:29:26.378Z"
@@ -1516,7 +1516,7 @@
             "open_issues": 41,
             "owner": "probberechts",
             "repo": "soccerdata",
-            "stars": 2150,
+            "stars": 2151,
             "topics": [
               "elo-rating",
               "espn",
@@ -1550,7 +1550,7 @@
             "open_issues": 40,
             "owner": "ML-KULeuven",
             "repo": "socceraction",
-            "stars": 832,
+            "stars": 833,
             "topics": [
               "soccer",
               "soccer-analytics",
@@ -1797,7 +1797,7 @@
             "open_issues": 12,
             "owner": "floodlight-sports",
             "repo": "floodlight",
-            "stars": 135,
+            "stars": 134,
             "topics": [
               "python",
               "sports-analytics",
@@ -2208,7 +2208,7 @@
             "open_issues": 24,
             "owner": "fivethirtyeight",
             "repo": "data",
-            "stars": 17504,
+            "stars": 17507,
             "topics": [
               "data"
             ]
@@ -2255,7 +2255,7 @@
             "open_issues": 38,
             "owner": "vaastav",
             "repo": "Fantasy-Premier-League",
-            "stars": 1829,
+            "stars": 1830,
             "topics": [
               "fantasy-premier-league",
               "fpl",
@@ -2281,7 +2281,7 @@
             "open_issues": 1,
             "owner": "devinpleuler",
             "repo": "analytics-handbook",
-            "stars": 1721,
+            "stars": 1722,
             "topics": []
           },
           "first_seen": "2026-08-28T11:29:26.378Z"
@@ -2302,7 +2302,7 @@
             "open_issues": 1,
             "owner": "devinpleuler",
             "repo": "analytics-handbook",
-            "stars": 1721,
+            "stars": 1722,
             "topics": []
           },
           "first_seen": "2026-08-28T11:29:26.378Z"
@@ -2353,7 +2353,7 @@
             "open_issues": 40,
             "owner": "ML-KULeuven",
             "repo": "socceraction",
-            "stars": 832,
+            "stars": 833,
             "topics": [
               "soccer",
               "soccer-analytics",
@@ -2426,7 +2426,7 @@
             "open_issues": 131,
             "owner": "roclark",
             "repo": "sportsipy",
-            "stars": 579,
+            "stars": 578,
             "topics": [
               "api",
               "artificial-intelligence",
@@ -2586,7 +2586,7 @@
             "id": 142275122,
             "language": "Jupyter Notebook",
             "license": "MIT",
-            "last_commit": "2026-11-29T09:14:50Z",
+            "last_commit": "2026-12-01T09:22:48Z",
             "open_issues": 83,
             "owner": "alan-turing-institute",
             "repo": "AIrsenal",
@@ -2750,8 +2750,8 @@
             "id": 34543233,
             "language": null,
             "license": null,
-            "last_commit": "2026-09-30T10:56:35Z",
-            "open_issues": 121,
+            "last_commit": "2026-12-01T13:35:03Z",
+            "open_issues": 119,
             "owner": "openfootball",
             "repo": "awesome-football",
             "stars": 256,
@@ -2775,7 +2775,7 @@
             "open_issues": 1,
             "owner": "martineastwood",
             "repo": "penaltyblog",
-            "stars": 250,
+            "stars": 249,
             "topics": [
               "betting",
               "betting-models",
@@ -2817,7 +2817,7 @@
             "open_issues": 1,
             "owner": "martineastwood",
             "repo": "penaltyblog",
-            "stars": 250,
+            "stars": 249,
             "topics": [
               "betting",
               "betting-models",
@@ -2955,7 +2955,7 @@
             "open_issues": 10,
             "owner": "dcaribou",
             "repo": "transfermarkt-scraper",
-            "stars": 182,
+            "stars": 181,
             "topics": []
           },
           "first_seen": "2026-08-28T11:29:26.378Z"
@@ -3098,27 +3098,6 @@
         },
         {
           "node_type": "item",
-          "title": "soc-viz-of-the-week",
-          "description": "⭐ by Son of a Corner - viz of the week",
-          "children": [],
-          "repo_info": {
-            "archived": false,
-            "description": "Son of a Corner's viz of the week",
-            "homepage": null,
-            "id": 527400059,
-            "language": "Jupyter Notebook",
-            "license": null,
-            "last_commit": "2023-02-13T04:49:28Z",
-            "open_issues": 0,
-            "owner": "sonofacorner",
-            "repo": "soc-viz-of-the-week",
-            "stars": 141,
-            "topics": []
-          },
-          "first_seen": "2026-08-28T11:29:26.378Z"
-        },
-        {
-          "node_type": "item",
           "title": "mapping-match-events-in-Python",
           "description": "⭐ by Luca Pappalardo, Alessio Rossi, and Paolo Cintia - code for working with and plotting Wyscout data as featured on Friends of Tracking. See the paper: A public data set of spatio-temporal match events in soccer competitions",
           "children": [],
@@ -3133,6 +3112,27 @@
             "open_issues": 3,
             "owner": "Friends-of-Tracking-Data-FoTD",
             "repo": "mapping-match-events-in-Python",
+            "stars": 140,
+            "topics": []
+          },
+          "first_seen": "2026-08-28T11:29:26.378Z"
+        },
+        {
+          "node_type": "item",
+          "title": "soc-viz-of-the-week",
+          "description": "⭐ by Son of a Corner - viz of the week",
+          "children": [],
+          "repo_info": {
+            "archived": false,
+            "description": "Son of a Corner's viz of the week",
+            "homepage": null,
+            "id": 527400059,
+            "language": "Jupyter Notebook",
+            "license": null,
+            "last_commit": "2023-02-13T04:49:28Z",
+            "open_issues": 0,
+            "owner": "sonofacorner",
+            "repo": "soc-viz-of-the-week",
             "stars": 140,
             "topics": []
           },
@@ -3219,6 +3219,48 @@
         },
         {
           "node_type": "item",
+          "title": "sportsdataverse-py",
+          "description": "by SportsDataverse - SportsDataverse Python package",
+          "children": [],
+          "repo_info": {
+            "archived": false,
+            "description": "Tidy sports data in Python: play-by-play, box scores, schedules, rosters and models across 100+ leagues (NFL, NBA, WNBA, MLB, NHL, college sports, soccer, international basketball and hockey). polars-first.",
+            "homepage": "https://py.sportsdataverse.org",
+            "id": 416449053,
+            "language": "Python",
+            "license": "MIT",
+            "last_commit": "2026-12-01T16:05:12Z",
+            "open_issues": 13,
+            "owner": "sportsdataverse",
+            "repo": "sportsdataverse-py",
+            "stars": 135,
+            "topics": [
+              "college-basketball",
+              "college-football",
+              "data-science",
+              "espn",
+              "hockey",
+              "mlb",
+              "nba",
+              "nfl",
+              "nflverse",
+              "nhl",
+              "play-by-play",
+              "polars",
+              "pwhl",
+              "python",
+              "soccer",
+              "sports-analytics",
+              "sports-data",
+              "sportsdataverse",
+              "wnba",
+              "womens-basketball"
+            ]
+          },
+          "first_seen": "2026-08-28T11:29:26.378Z"
+        },
+        {
+          "node_type": "item",
           "title": "FantasyPremierLeague.py",
           "description": "⭐ by Guy Daher - football statistics for your mini leagues",
           "children": [],
@@ -3257,48 +3299,6 @@
         },
         {
           "node_type": "item",
-          "title": "sportsdataverse-py",
-          "description": "by SportsDataverse - SportsDataverse Python package",
-          "children": [],
-          "repo_info": {
-            "archived": false,
-            "description": "Tidy sports data in Python: play-by-play, box scores, schedules, rosters and models across 100+ leagues (NFL, NBA, WNBA, MLB, NHL, college sports, soccer, international basketball and hockey). polars-first.",
-            "homepage": "https://py.sportsdataverse.org",
-            "id": 416449053,
-            "language": "Python",
-            "license": "MIT",
-            "last_commit": "2026-11-30T08:32:00Z",
-            "open_issues": 15,
-            "owner": "sportsdataverse",
-            "repo": "sportsdataverse-py",
-            "stars": 134,
-            "topics": [
-              "college-basketball",
-              "college-football",
-              "data-science",
-              "espn",
-              "hockey",
-              "mlb",
-              "nba",
-              "nfl",
-              "nflverse",
-              "nhl",
-              "play-by-play",
-              "polars",
-              "pwhl",
-              "python",
-              "soccer",
-              "sports-analytics",
-              "sports-data",
-              "sportsdataverse",
-              "wnba",
-              "womens-basketball"
-            ]
-          },
-          "first_seen": "2026-08-28T11:29:26.378Z"
-        },
-        {
-          "node_type": "item",
           "title": "highlight_text",
           "description": "⭐ by @danzn1 - functions to plot text with highlighted substrings in matplotlib",
           "children": [],
@@ -3313,7 +3313,7 @@
             "open_issues": 1,
             "owner": "znstrider",
             "repo": "highlight_text",
-            "stars": 133,
+            "stars": 132,
             "topics": []
           },
           "first_seen": "2026-08-28T11:29:26.378Z"
@@ -3930,6 +3930,32 @@
         },
         {
           "node_type": "item",
+          "title": "itscalledsoccer",
+          "description": "by American Soccer Analysis - Python package that wraps the ASA API",
+          "children": [],
+          "repo_info": {
+            "archived": false,
+            "description": "Python package for the American Soccer Analysis API ⚽🦅",
+            "homepage": "https://american-soccer-analysis.github.io/itscalledsoccer/",
+            "id": 375524987,
+            "language": "Python",
+            "license": "MIT",
+            "last_commit": "2026-11-20T19:59:16Z",
+            "open_issues": 1,
+            "owner": "American-Soccer-Analysis",
+            "repo": "itscalledsoccer",
+            "stars": 64,
+            "topics": [
+              "api-wrapper",
+              "itscalledsoccer",
+              "soccer",
+              "soccer-api"
+            ]
+          },
+          "first_seen": "2026-08-28T11:29:26.378Z"
+        },
+        {
+          "node_type": "item",
           "title": "SoFIFA",
           "description": "⭐ by Diogo Dantas - a SoFIFA webcrawler and Machine Learning prediction",
           "children": [],
@@ -3953,32 +3979,6 @@
               "machine-learning",
               "python",
               "spider"
-            ]
-          },
-          "first_seen": "2026-08-28T11:29:26.378Z"
-        },
-        {
-          "node_type": "item",
-          "title": "itscalledsoccer",
-          "description": "by American Soccer Analysis - Python package that wraps the ASA API",
-          "children": [],
-          "repo_info": {
-            "archived": false,
-            "description": "Python package for the American Soccer Analysis API ⚽🦅",
-            "homepage": "https://american-soccer-analysis.github.io/itscalledsoccer/",
-            "id": 375524987,
-            "language": "Python",
-            "license": "MIT",
-            "last_commit": "2026-11-20T19:59:16Z",
-            "open_issues": 1,
-            "owner": "American-Soccer-Analysis",
-            "repo": "itscalledsoccer",
-            "stars": 63,
-            "topics": [
-              "api-wrapper",
-              "itscalledsoccer",
-              "soccer",
-              "soccer-api"
             ]
           },
           "first_seen": "2026-08-28T11:29:26.378Z"
@@ -4155,7 +4155,7 @@
             "id": 419544316,
             "language": "Python",
             "license": "GPL-3.0",
-            "last_commit": "2026-11-29T15:37:41Z",
+            "last_commit": "2026-11-30T19:20:02Z",
             "open_issues": 3,
             "owner": "sportsdataverse",
             "repo": "sportypy",
@@ -5816,7 +5816,7 @@
             "id": 350140643,
             "language": "R",
             "license": "GPL-3.0",
-            "last_commit": "2026-11-30T08:28:57Z",
+            "last_commit": "2026-11-30T19:17:15Z",
             "open_issues": 6,
             "owner": "sportsdataverse",
             "repo": "sportyR",
@@ -6862,8 +6862,8 @@
             "id": 136148315,
             "language": null,
             "license": "CC0-1.0",
-            "last_commit": "2026-08-11T11:38:25Z",
-            "open_issues": 4,
+            "last_commit": "2026-12-01T13:26:48Z",
+            "open_issues": 3,
             "owner": "openfootball",
             "repo": "worldcup.json",
             "stars": 485,
@@ -6900,7 +6900,7 @@
             "open_issues": 2,
             "owner": "SkillCorner",
             "repo": "opendata",
-            "stars": 476,
+            "stars": 477,
             "topics": [
               "datascience",
               "soccer",
@@ -7388,7 +7388,7 @@
             "id": 318554888,
             "language": null,
             "license": null,
-            "last_commit": "2026-11-26T22:29:45Z",
+            "last_commit": "2026-11-30T21:23:40Z",
             "open_issues": 1,
             "owner": "theFPLkiwi",
             "repo": "theFPLkiwi",
@@ -7691,7 +7691,7 @@
             "open_issues": 0,
             "owner": "sonofacorner",
             "repo": "soc-viz-of-the-week",
-            "stars": 141,
+            "stars": 140,
             "topics": []
           },
           "first_seen": "2026-08-28T11:29:26.378Z"
@@ -7902,27 +7902,6 @@
         },
         {
           "node_type": "item",
-          "title": "soc-viz-of-the-week",
-          "description": "⭐ by Son of a Corner - viz of the week repository",
-          "children": [],
-          "repo_info": {
-            "archived": false,
-            "description": "Son of a Corner's viz of the week",
-            "homepage": null,
-            "id": 527400059,
-            "language": "Jupyter Notebook",
-            "license": null,
-            "last_commit": "2023-02-13T04:49:28Z",
-            "open_issues": 0,
-            "owner": "sonofacorner",
-            "repo": "soc-viz-of-the-week",
-            "stars": 141,
-            "topics": []
-          },
-          "first_seen": "2026-08-28T11:29:26.378Z"
-        },
-        {
-          "node_type": "item",
           "title": "football-graphs",
           "description": "by Rodolfo Mói - Graphs and passing networks in football",
           "children": [],
@@ -7960,6 +7939,27 @@
               "soccer",
               "sports-analytics"
             ]
+          },
+          "first_seen": "2026-08-28T11:29:26.378Z"
+        },
+        {
+          "node_type": "item",
+          "title": "soc-viz-of-the-week",
+          "description": "⭐ by Son of a Corner - viz of the week repository",
+          "children": [],
+          "repo_info": {
+            "archived": false,
+            "description": "Son of a Corner's viz of the week",
+            "homepage": null,
+            "id": 527400059,
+            "language": "Jupyter Notebook",
+            "license": null,
+            "last_commit": "2023-02-13T04:49:28Z",
+            "open_issues": 0,
+            "owner": "sonofacorner",
+            "repo": "soc-viz-of-the-week",
+            "stars": 140,
+            "topics": []
           },
           "first_seen": "2026-08-28T11:29:26.378Z"
         },
@@ -9341,7 +9341,7 @@
             "open_issues": 40,
             "owner": "ML-KULeuven",
             "repo": "socceraction",
-            "stars": 832,
+            "stars": 833,
             "topics": [
               "soccer",
               "soccer-analytics",
@@ -9393,7 +9393,7 @@
                 "open_issues": 24,
                 "owner": "fivethirtyeight",
                 "repo": "data",
-                "stars": 17504,
+                "stars": 17507,
                 "topics": [
                   "data"
                 ]
@@ -9786,7 +9786,7 @@
             "open_issues": 1,
             "owner": "matiassingers",
             "repo": "awesome-readme",
-            "stars": 21787,
+            "stars": 21788,
             "topics": [
               "awesome",
               "awesome-list",
@@ -9812,7 +9812,7 @@
             "open_issues": 1,
             "owner": "devinpleuler",
             "repo": "analytics-handbook",
-            "stars": 1721,
+            "stars": 1722,
             "topics": []
           },
           "first_seen": "2026-08-28T11:29:26.378Z"
@@ -9878,7 +9878,7 @@
     }
   ],
   "metadata": {
-    "last_updated": "2026-11-30T08:35:56.538Z",
+    "last_updated": "2026-12-01T16:12:44.359Z",
     "original_repository_info": {
       "archived": false,
       "description": "📊⚽  A collection of football analytics projects, data, and analysis by Edd Webster (@eddwebster), including a curated list of publicly available resources published by the football analytics community.",
@@ -9887,10 +9887,10 @@
       "language": "Jupyter Notebook",
       "license": null,
       "last_commit": "2025-10-09T10:51:47Z",
-      "open_issues": 5,
+      "open_issues": 6,
       "owner": "eddwebster",
       "repo": "football_analytics",
-      "stars": 2875,
+      "stars": 2876,
       "topics": [
         "analytics",
         "awesome",
