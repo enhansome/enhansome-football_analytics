@@ -100,7 +100,7 @@
             "open_issues": 102,
             "owner": "PySport",
             "repo": "kloppy",
-            "stars": 575,
+            "stars": 574,
             "topics": []
           },
           "first_seen": "2026-08-28T11:29:26.378Z"
@@ -311,7 +311,7 @@
             "open_issues": 11,
             "owner": "JoGall",
             "repo": "soccermatics",
-            "stars": 342,
+            "stars": 343,
             "topics": []
           },
           "first_seen": "2026-08-28T11:29:26.378Z"
@@ -332,7 +332,7 @@
             "open_issues": 18,
             "owner": "hudl",
             "repo": "StatsBombR",
-            "stars": 315,
+            "stars": 317,
             "topics": []
           },
           "first_seen": "2026-08-28T11:29:26.378Z"
@@ -433,7 +433,7 @@
             "language": null,
             "license": "CC0-1.0",
             "last_commit": "2020-11-17T15:36:48Z",
-            "open_issues": 23,
+            "open_issues": 24,
             "owner": "matiasmascioto",
             "repo": "awesome-soccer-analytics",
             "stars": 634,
@@ -482,7 +482,7 @@
             "language": null,
             "license": "MIT",
             "last_commit": "2022-03-30T18:13:51Z",
-            "open_issues": 17,
+            "open_issues": 18,
             "owner": "diegopastor",
             "repo": "awesome-football-analytics",
             "stars": 226,
@@ -587,7 +587,7 @@
                 "language": null,
                 "license": "CC0-1.0",
                 "last_commit": "2020-11-17T15:36:48Z",
-                "open_issues": 23,
+                "open_issues": 24,
                 "owner": "matiasmascioto",
                 "repo": "awesome-soccer-analytics",
                 "stars": 634,
@@ -615,7 +615,7 @@
                 "language": null,
                 "license": "MIT",
                 "last_commit": "2022-03-30T18:13:51Z",
-                "open_issues": 17,
+                "open_issues": 18,
                 "owner": "diegopastor",
                 "repo": "awesome-football-analytics",
                 "stars": 226,
@@ -678,7 +678,7 @@
             "open_issues": 65,
             "owner": "hudl",
             "repo": "open-data",
-            "stars": 3861,
+            "stars": 3866,
             "topics": [
               "football",
               "football-data",
@@ -845,7 +845,7 @@
             "open_issues": 2,
             "owner": "SkillCorner",
             "repo": "opendata",
-            "stars": 477,
+            "stars": 478,
             "topics": [
               "datascience",
               "soccer",
@@ -1137,10 +1137,10 @@
             "language": "CSS",
             "license": "MIT",
             "last_commit": "2023-12-12T02:02:05Z",
-            "open_issues": 7,
+            "open_issues": 8,
             "owner": "jokecamp",
             "repo": "FootballData",
-            "stars": 766,
+            "stars": 768,
             "topics": [
               "data",
               "football",
@@ -1208,7 +1208,7 @@
             "open_issues": 65,
             "owner": "hudl",
             "repo": "open-data",
-            "stars": 3861,
+            "stars": 3866,
             "topics": [
               "football",
               "football-data",
@@ -1257,7 +1257,7 @@
             "open_issues": 2,
             "owner": "SkillCorner",
             "repo": "opendata",
-            "stars": 477,
+            "stars": 478,
             "topics": [
               "datascience",
               "soccer",
@@ -1597,7 +1597,7 @@
             "open_issues": 102,
             "owner": "PySport",
             "repo": "kloppy",
-            "stars": 575,
+            "stars": 574,
             "topics": []
           },
           "first_seen": "2026-08-28T11:29:26.378Z"
@@ -2055,7 +2055,7 @@
             "open_issues": 11,
             "owner": "JoGall",
             "repo": "soccermatics",
-            "stars": 342,
+            "stars": 343,
             "topics": []
           },
           "first_seen": "2026-08-28T11:29:26.378Z"
@@ -2076,7 +2076,7 @@
             "open_issues": 18,
             "owner": "hudl",
             "repo": "StatsBombR",
-            "stars": 315,
+            "stars": 317,
             "topics": []
           },
           "first_seen": "2026-08-28T11:29:26.378Z"
@@ -2208,7 +2208,7 @@
             "open_issues": 24,
             "owner": "fivethirtyeight",
             "repo": "data",
-            "stars": 17507,
+            "stars": 17506,
             "topics": [
               "data"
             ]
@@ -2323,7 +2323,7 @@
             "open_issues": 2,
             "owner": "openfootball",
             "repo": "football.json",
-            "stars": 1077,
+            "stars": 1079,
             "topics": [
               "bundesliga",
               "football",
@@ -2376,10 +2376,10 @@
             "language": "CSS",
             "license": "MIT",
             "last_commit": "2023-12-12T02:02:05Z",
-            "open_issues": 7,
+            "open_issues": 8,
             "owner": "jokecamp",
             "repo": "FootballData",
-            "stars": 766,
+            "stars": 768,
             "topics": [
               "data",
               "football",
@@ -2586,7 +2586,7 @@
             "id": 142275122,
             "language": "Jupyter Notebook",
             "license": "MIT",
-            "last_commit": "2026-12-01T09:22:48Z",
+            "last_commit": "2026-12-02T14:21:59Z",
             "open_issues": 83,
             "owner": "alan-turing-institute",
             "repo": "AIrsenal",
@@ -2901,7 +2901,7 @@
             "open_issues": 3,
             "owner": "solioanalytics",
             "repo": "open-fpl-solver",
-            "stars": 194,
+            "stars": 195,
             "topics": []
           },
           "first_seen": "2026-08-28T11:29:26.378Z"
@@ -3212,7 +3212,7 @@
             "open_issues": 2,
             "owner": "Friends-of-Tracking-Data-FoTD",
             "repo": "passing-networks-in-python",
-            "stars": 137,
+            "stars": 138,
             "topics": []
           },
           "first_seen": "2026-08-28T11:29:26.378Z"
@@ -3229,8 +3229,8 @@
             "id": 416449053,
             "language": "Python",
             "license": "MIT",
-            "last_commit": "2026-12-01T16:05:12Z",
-            "open_issues": 13,
+            "last_commit": "2026-12-02T15:56:24Z",
+            "open_issues": 14,
             "owner": "sportsdataverse",
             "repo": "sportsdataverse-py",
             "stars": 135,
@@ -3940,7 +3940,7 @@
             "id": 375524987,
             "language": "Python",
             "license": "MIT",
-            "last_commit": "2026-11-20T19:59:16Z",
+            "last_commit": "2026-12-01T19:33:10Z",
             "open_issues": 1,
             "owner": "American-Soccer-Analysis",
             "repo": "itscalledsoccer",
@@ -4155,8 +4155,8 @@
             "id": 419544316,
             "language": "Python",
             "license": "GPL-3.0",
-            "last_commit": "2026-11-30T19:20:02Z",
-            "open_issues": 3,
+            "last_commit": "2026-12-02T09:33:44Z",
+            "open_issues": 7,
             "owner": "sportsdataverse",
             "repo": "sportypy",
             "stars": 52,
@@ -4922,6 +4922,27 @@
         },
         {
           "node_type": "item",
+          "title": "DataVizTutorial",
+          "description": "by @shreyas7kha - a tutorial on how to make dashboards using matplotlib using data from FBref and Understat",
+          "children": [],
+          "repo_info": {
+            "archived": false,
+            "description": "A tutorial on how to make dashboards using matplotlib using data from Fbref and Understat",
+            "homepage": null,
+            "id": 365247885,
+            "language": "Jupyter Notebook",
+            "license": null,
+            "last_commit": "2021-05-07T13:47:36Z",
+            "open_issues": 0,
+            "owner": "shreyas7kha",
+            "repo": "DataVizTutorial",
+            "stars": 21,
+            "topics": []
+          },
+          "first_seen": "2026-08-28T11:29:26.378Z"
+        },
+        {
+          "node_type": "item",
           "title": "FC-Python-Tutorials",
           "description": "by Jamie Dos Anjos (FC Python) - Collection of tutorials and resources from FC Python",
           "children": [],
@@ -4964,27 +4985,6 @@
               "soccer-analytics",
               "voronoi"
             ]
-          },
-          "first_seen": "2026-08-28T11:29:26.378Z"
-        },
-        {
-          "node_type": "item",
-          "title": "DataVizTutorial",
-          "description": "by @shreyas7kha - a tutorial on how to make dashboards using matplotlib using data from FBref and Understat",
-          "children": [],
-          "repo_info": {
-            "archived": false,
-            "description": "A tutorial on how to make dashboards using matplotlib using data from Fbref and Understat",
-            "homepage": null,
-            "id": 365247885,
-            "language": "Jupyter Notebook",
-            "license": null,
-            "last_commit": "2021-05-07T13:47:36Z",
-            "open_issues": 0,
-            "owner": "shreyas7kha",
-            "repo": "DataVizTutorial",
-            "stars": 20,
-            "topics": []
           },
           "first_seen": "2026-08-28T11:29:26.378Z"
         },
@@ -5722,7 +5722,7 @@
             "open_issues": 11,
             "owner": "JoGall",
             "repo": "soccermatics",
-            "stars": 342,
+            "stars": 343,
             "topics": []
           },
           "first_seen": "2026-08-28T11:29:26.378Z"
@@ -5816,7 +5816,7 @@
             "id": 350140643,
             "language": "R",
             "license": "GPL-3.0",
-            "last_commit": "2026-11-30T19:17:15Z",
+            "last_commit": "2026-12-02T02:36:07Z",
             "open_issues": 6,
             "owner": "sportsdataverse",
             "repo": "sportyR",
@@ -6762,10 +6762,10 @@
             "language": "CSS",
             "license": "MIT",
             "last_commit": "2023-12-12T02:02:05Z",
-            "open_issues": 7,
+            "open_issues": 8,
             "owner": "jokecamp",
             "repo": "FootballData",
-            "stars": 766,
+            "stars": 768,
             "topics": [
               "data",
               "football",
@@ -6788,7 +6788,7 @@
             "language": null,
             "license": "CC0-1.0",
             "last_commit": "2020-11-17T15:36:48Z",
-            "open_issues": 23,
+            "open_issues": 24,
             "owner": "matiasmascioto",
             "repo": "awesome-soccer-analytics",
             "stars": 634,
@@ -6900,7 +6900,7 @@
             "open_issues": 2,
             "owner": "SkillCorner",
             "repo": "opendata",
-            "stars": 477,
+            "stars": 478,
             "topics": [
               "datascience",
               "soccer",
@@ -6976,7 +6976,7 @@
             "language": null,
             "license": "MIT",
             "last_commit": "2022-03-30T18:13:51Z",
-            "open_issues": 17,
+            "open_issues": 18,
             "owner": "diegopastor",
             "repo": "awesome-football-analytics",
             "stars": 226,
@@ -7009,7 +7009,7 @@
             "open_issues": 0,
             "owner": "luukhopman",
             "repo": "football-logos",
-            "stars": 186,
+            "stars": 187,
             "topics": [
               "2023",
               "2024",
@@ -7122,7 +7122,7 @@
             "open_issues": 13,
             "owner": "rodmoioliveira",
             "repo": "football-graphs",
-            "stars": 140,
+            "stars": 141,
             "topics": [
               "algebraic-connectivity",
               "betweenness-centrality",
@@ -7816,7 +7816,7 @@
             "open_issues": 0,
             "owner": "luukhopman",
             "repo": "football-logos",
-            "stars": 186,
+            "stars": 187,
             "topics": [
               "2023",
               "2024",
@@ -7916,7 +7916,7 @@
             "open_issues": 13,
             "owner": "rodmoioliveira",
             "repo": "football-graphs",
-            "stars": 140,
+            "stars": 141,
             "topics": [
               "algebraic-connectivity",
               "betweenness-centrality",
@@ -9175,7 +9175,7 @@
             "open_issues": 2,
             "owner": "Friends-of-Tracking-Data-FoTD",
             "repo": "passing-networks-in-python",
-            "stars": 137,
+            "stars": 138,
             "topics": []
           },
           "first_seen": "2026-08-28T11:29:26.378Z"
@@ -9393,7 +9393,7 @@
                 "open_issues": 24,
                 "owner": "fivethirtyeight",
                 "repo": "data",
-                "stars": 17507,
+                "stars": 17506,
                 "topics": [
                   "data"
                 ]
@@ -9786,7 +9786,7 @@
             "open_issues": 1,
             "owner": "matiassingers",
             "repo": "awesome-readme",
-            "stars": 21788,
+            "stars": 21797,
             "topics": [
               "awesome",
               "awesome-list",
@@ -9830,7 +9830,7 @@
             "language": null,
             "license": "CC0-1.0",
             "last_commit": "2020-11-17T15:36:48Z",
-            "open_issues": 23,
+            "open_issues": 24,
             "owner": "matiasmascioto",
             "repo": "awesome-soccer-analytics",
             "stars": 634,
@@ -9878,7 +9878,7 @@
     }
   ],
   "metadata": {
-    "last_updated": "2026-12-01T16:12:44.359Z",
+    "last_updated": "2026-12-02T21:39:49.104Z",
     "original_repository_info": {
       "archived": false,
       "description": "📊⚽  A collection of football analytics projects, data, and analysis by Edd Webster (@eddwebster), including a curated list of publicly available resources published by the football analytics community.",
@@ -9890,7 +9890,7 @@
       "open_issues": 6,
       "owner": "eddwebster",
       "repo": "football_analytics",
-      "stars": 2876,
+      "stars": 2877,
       "topics": [
         "analytics",
         "awesome",
